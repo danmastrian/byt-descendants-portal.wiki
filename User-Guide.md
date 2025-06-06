@@ -71,7 +71,10 @@ Sets the first DMX channel used by the system. If the selected channel is C, the
 
 ## Caveats
 
-- `Effect Trigger` and `Rotation Speed` do not respond well to fading or gradual transitions. Effect Trigger expects discrete start/stop input signals, and `Rotation Speed` changes result in recalculation of pixel values at each time `t`, which can result in discontinuous or jarring visual transitions. Both channels should be set to discrete values during a cue and should not vary as a function of time.
+- `Effect Trigger` and `Rotation Speed` *do not* respond well to fading or gradual transitions.
+- `Effect Trigger` expects discrete start/stop signals.
+- `Rotation Speed` changes result in recalculation of pixel values at each time `t`, which can result in discontinuous or jarring visual transitions.
+- Both channels should be set to discrete values during a cue while LEDs are disabled, and channel values should *not* vary continuously as a function of time.
 
 # LED Brightness
 
