@@ -17,8 +17,7 @@ The code in this repo was written for the [Adafruit Feather M4 Express (SAMD51)]
 Keypad input is handled by an [Adafruit TCA8418](https://www.adafruit.com/product/4918), to reduce the number of GPIO pins used on the M4,
 because specific pins are needed for the 8 LED data outputs.
 
-NeoPixel data output is managed by an [Adafruit NeoPXL8 Friend](https://www.adafruit.com/product/3975), which drives 8 LED strips concurrently
-and uses DMA to avoid blocking the M4's CPU.
+NeoPixel data output is managed by an [Adafruit NeoPXL8 Friend](https://www.adafruit.com/product/3975), which drives up to 8 LED strips concurrently (this project uses only 6) and uses DMA to avoid blocking the M4's CPU. DMA aside, partitioning and parallelizing the NeoPixel data stream is the only way to achieve an acceptable frame rate with a large number of LEDs, since the NeoPixel data protocol requires specific delays to encode and transmit each bit.
 
 # DMX512 Interface
 
