@@ -69,6 +69,11 @@ Sets the first DMX channel used by the system. If the selected channel is C, the
 |C+6|B|0-255|
 |C+7|W|0-255|
 
+## Caveats
+
+- `Effect Trigger` and `Rotation Speed` do not respond well to fading or gradual transitions. Effect Trigger expects discrete start/stop input signals, and `Rotation Speed` changes result in recalculation of pixel values at each time `t`. Both channels should be set to discrete values, and should not vary as a function of time.
+
+
 # LED Brightness
 
 Sets the maximum brightness of the LEDs. The dimmest value is 5 and the brightest is 255.
