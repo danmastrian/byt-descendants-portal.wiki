@@ -51,6 +51,8 @@ Fortunately, the DMX protocol is eventually-consistent. So despite these problem
   - Originally, I was planning to interconnect the 5VDC lines among all strips. But I was worried that this could result in the entire system trying to draw power from a single power line, e.g. if the other 5 cables were disconnected. So I added a 15A circuit breaker on each of the 6 5VDC supply lines. Fortunately, these never tripped, but I think it was a good idea to add them.
 - [Diode](https://www.amazon.com/dp/B0C1V6Y8ND)
   - This prevents the MCUs from trying to back-power the LED strips when the main PSU is off and the MCUs are being powered via USB. I learned this the hard way.
+- [AC Power](https://www.amazon.com/dp/B0DP9H478B)
+  - This panel-mount connector allowed me to use a standard NEMA cable (detachable, so the box had no permanently-dangling cables), and it also provided a rugged main power switch. Much better than hard-wiring an AC power cable through a cable gland.
 
 # Physical Structure
 
