@@ -70,3 +70,21 @@ The strips were wired as 6 independent 2-meter strips, so each had its own 5V, G
 At the control box, I used locking aviation-style multi-pin connectors (https://www.amazon.com/dp/B0BMT6PXGP and https://www.amazon.com/dp/B0BMTRRHD8) for durability. For some reason, I initially decided to separate the power connectors (3 x 4-pin) from the data connector (1 x 6-pin), probably because I knew I was going to use heavier-gauge wire for the power lines. In hindsight, this decision really complicated the cabling, because while power/data was separated at the box side, it still had to be matched up at the strip side. This meant that the wires crossed and I ended up having to treat the whole thing as a single big wiring harness, rather than just having 6 separate cables, each with its own power + data. Next time, I would strongly consider just using 6 x 3-pin connectors.
 
 At the strip side, the cables were terminated with 3-pin JST connectors to match what the strips were shipped with. I added a [10,000uF electrolytic capacitor](https://www.amazon.com/dp/B0DHDFH5K1) between 5V and GND at the end of each cable. To be honest, I'm pretty clueless about when/where to add capacitors and how to properly select them, and I would welcome advice on how to understand this better. Adafruit's NeoPixel uberguide recommends a smaller capacitor, but I have found that larger LED counts seem to glitch unless I scale up the capacitance proportionally. But I don't really know if I'm doing the right thing here.
+
+# Time Accuracy
+
+Standard Arduino time functions such as `millis()` and `micros()` appear to be unreliable when code can mask interrupts. This complicated measurement of things like rendering rate (frames-per-second) and time spent with interrupts disabled (e.g. to debug communications glitches).
+
+I am currently investigating how to read counters from oscillators on the SAMD51 hardware which are not affected by interrupt masking, allowing for more reliable time measurements.
+
+# Error Recovery
+
+## Watchdog Timer
+
+
+
+## Handlers
+
+## JTAG/SWD
+
+
