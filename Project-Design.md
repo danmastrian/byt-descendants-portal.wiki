@@ -79,12 +79,14 @@ I am currently investigating how to read counters from oscillators on the SAMD51
 
 # Error Recovery
 
-## Watchdog Timer
+## Watchdog Timer and Fault Handlers
 
+These sketches occasionally froze, and I was not prepared to debug where and why they halted. However, the SAMD51 processor has a Watchdog Timer feature, where you can specify that the code must reset the timer within X seconds or else the WDT will reset the MCU.
 
-
-## Handlers
+This seemed like a practical solution to this problem, which did not require me to debug the root cause (i2c bus lockup? hard fault?). I also added fault handlers so that the M4 chip would reset if a hard fault or other unrecoverable issue occurred. I am still working on figuring out how to identify the root cause of this sort of issue.
 
 ## JTAG/SWD
+
+
 
 
