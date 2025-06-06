@@ -1,5 +1,4 @@
-
-### Home Screen
+# Home Screen
 
 When the system has finished starting up, the home screen will be displayed.
 
@@ -35,7 +34,7 @@ If the system is unlocked, pressing `OK` will open the main menu, which allows y
 
 If the system is locked, pressing `OK` will prompt you to enter the unlock code.
 
-### Run Show
+# Run Show
 
 When the system is in manual mode, animations can be cued manually from the `RUN SHOW` screen.
 
@@ -48,14 +47,14 @@ On the `RUN SHOW` screen, the buttons behave as follows:
 |RIGHT|Isle: start or switch-to animation|
 |OK|Finale: start or switch-to animation|
 
-### DMX Dump
+# DMX Dump
 
 Displays DMX channel values. The first page shows the DMX channels currently in use by the system.
 Pressing `LEFT` or `RIGHT` will cycle through all channels in the DMX universe.
 
 A `*` character on the first line toggles on/off every time a packet of DMX data is received from the DMX receiver microcontroller.
 
-### DMX Channel
+# DMX Channel
 
 Sets the first DMX channel used by the system. If the selected channel is C, the DMX footprint will be:
 
@@ -70,12 +69,12 @@ Sets the first DMX channel used by the system. If the selected channel is C, the
 |C+6|B|0-255|
 |C+7|W|0-255|
 
-### LED Brightness
+# LED Brightness
 
 Sets the maximum brightness of the LEDs. The dimmest value is 5 and the brightest is 255.
 This value can be increased or decreased in increments of 5.
 
-### Mode
+# Mode
 
 Sets the operating mode of the system.
 
@@ -87,7 +86,7 @@ Sets the operating mode of the system.
 |3|Manual Sensory|Use 'Run Show' to manually trigger effects; output is limited to be sensory-friendly|
 |4|DMX|System is controlled via DMX|
 
-### Lock Interface
+# Lock Interface
 
 Press `OK` to lock the system to prevent settings from being changed.
 When locked, only the home screen will be available, the word `LOCK` will appear in the upper-right corner, and a code will be required to unlock the system.
