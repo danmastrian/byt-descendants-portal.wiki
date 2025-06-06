@@ -13,7 +13,7 @@ When the system has finished starting up, the home screen will be displayed.
 Press [OK] for menu
 ```
 
-The first line has a spinning indicator to show that the main event loop is running.
+The first line has a spinning indicator to show that the main event loop is running, and the word 'READY' will toggle between normal and inverted colors.
 It also shows the current operating mode of the system, and the word `LOCK` if the system is locked.
 
 The `Bright` line shows the configured LED brightness level (0-255 and 0%-100%).
