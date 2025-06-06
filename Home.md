@@ -1,8 +1,6 @@
-# LED Portal for Disney's _Descendants_ Musical
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![IMG_0848](https://github.com/user-attachments/assets/0ce6afca-fe0a-4230-8061-792cdd0d43ad) ![Screenshot 2025-06-01 192745](https://github.com/user-attachments/assets/24c56cc4-0dbe-4a2b-95bd-d9916ad9d7aa)
 
-## Overview
+# LED Portal for Disney's _Descendants_ Musical
 
 This repo contains the microcontroller code for a system that drives ~2300 WS2812 ("[NeoPixel](https://learn.adafruit.com/adafruit-neopixel-uberguide/the-magic-of-neopixels)") LEDs
 for a community theater production of [Disney's "Descendants" musical](https://www.mtishows.com/disneys-descendants-the-musical).
