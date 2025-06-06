@@ -39,7 +39,7 @@ I had to add external pullup resistors to this bus, and I was never quite sure i
 
 The pullup resistance was probably a red herring. My current theory is that the errors were mainly caused by various libraries on the M4 masking interrupts for too long, causing the M4 to respond too slowly to i<sup>2</sup>c transmissions from the ESP32. When I disabled everything else in the M4 code other than the i<sup>2</sup>c receiving bits, the communication was rock-solid. So now I am experimenting with USART (seems to have similar problems despite hardware receive buffering) and SPI. I also plan to try inverting the control and having the M4 request data from the ESP32, so that at least it can control the timing of when it is communicating vs when it is doing other work like sending LED data, updating the OLED display, or polling the keypad module.
 
-Fortunately, the DMX protocol is eventually-consistent. So despite these problems, the worst case was that the DMX update latency increased &mdash; it took longer to get a complete copy of the latest DMX universe data, but it always did eventually arrive (e.g. within 250 msec). But I would still like to solve this problem so that the system can respond much faster.
+Fortunately, the DMX protocol is eventually-consistent. So despite these problems, the worst case was that the DMX update latency increased&mdash;it took longer to get a complete copy of the latest DMX universe data, but it always did eventually arrive (e.g. within 250 msec). But I would still like to solve this problem so that the system can respond much faster.
 
 # Power Supply
 
